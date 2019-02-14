@@ -105,7 +105,7 @@ YouTube Link:[https://youtu.be/2I0j2J7KG7Q](https://youtu.be/2I0j2J7KG7Q)
 > **The user can select the course career using the course career dropdown and can view the courses for the respective course career.**
 ***
 
-![](https://github.com/mandaaparna/WEB/blob/master/Lab1/Documentation/compurtscience_select.PNG?raw=true)
+![](https://github.com/mandaaparna/WEB/blob/master/Lab1/Documentation/compurtscience_select.png?raw=true)
 
 
 > **Below is the screen that lists all the courses for graduate course career.To enroll into a specific course, the user can click on “enroll now” button of that course. For the previously enrolled courses “enroll now” button will not be available.**
