@@ -116,7 +116,7 @@ YouTube Link:[https://youtu.be/2I0j2J7KG7Q](https://youtu.be/2I0j2J7KG7Q)
 > **After clicking the “enroll now” button, the user has been enrolled into that course and a success message “successfully enrolled” will be displayed.**
 ***
 
-![](https://github.com/mandaaparna/WEB/blob/master/Lab1/Documentation/enrolled_success.PNG?raw=true)
+![](https://github.com/mandaaparna/WEB/blob/master/Lab1/Documentation/enrolled_sucess.PNG?raw=true)
 
  
 > **The user can logout of the application anytime using the “logout” button in the header region.**
