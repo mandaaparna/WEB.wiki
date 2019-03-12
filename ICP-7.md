@@ -12,12 +12,12 @@ In the source code, we need to edit the customer-edit.component.ts and customer-
 
 
 Outputs:
-![](https://github.com/kishankoushik/Programming-for-web-cloud-android/blob/master/ICP7/Web_Lesson7_withNodeModules/Web_Lesson7_withNodeModules/ICP/Documentation/1.png)<br/>
+![](https://github.com/mandaaparna/WEB/blob/master/ICP7/images/1.png?raw=true)<br/>
 
-![](https://github.com/kishankoushik/Programming-for-web-cloud-android/blob/master/ICP7/Web_Lesson7_withNodeModules/Web_Lesson7_withNodeModules/ICP/Documentation/2.png)<br/>
+![](https://github.com/mandaaparna/WEB/blob/master/ICP7/images/2.png?raw=true)<br/>
 
-![](https://github.com/kishankoushik/Programming-for-web-cloud-android/blob/master/ICP7/Web_Lesson7_withNodeModules/Web_Lesson7_withNodeModules/ICP/Documentation/3.png)<br/>
+![](https://github.com/mandaaparna/WEB/blob/master/ICP7/images/3.png?raw=true)<br/>
 
 The below screenshot shows the created list of customers in the application
-![](https://github.com/kishankoushik/Programming-for-web-cloud-android/blob/master/ICP7/Web_Lesson7_withNodeModules/Web_Lesson7_withNodeModules/ICP/Documentation/4.png)<br/>
+![](https://github.com/mandaaparna/WEB/blob/master/ICP7/images/4.png?raw=true)<br/>
 
