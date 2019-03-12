@@ -8,7 +8,7 @@
 
 In today's task, we have to Update and Delete the customer records that were created in the customer management system.
 
-In the source code, we need to edit the customer-edit.component.ts and customer-edit.component.html files to redirect to the edit page which displays the main page to edit the details.
+
 
 
 Outputs:
