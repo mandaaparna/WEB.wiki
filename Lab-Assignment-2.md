@@ -8,7 +8,7 @@ Yenugu Lohitha     Class id - 34<br>
 
 YouTube Link: https://youtu.be/MrQ-1fTU1XU
 
-*1.Basic Snake Game with Angular*
+**1.Basic Snake Game with Angular**
 
 In this game, the player uses the arrow keys to move the snake around the board. There are three levels described below.
 <br>
@@ -69,7 +69,7 @@ Workflow of the Application:
    <img src="https://github.com/Boyapatiramya/WEB/blob/master/lab2-1/images/error.PNG?raw=true"/>
 <br>
 
-*2.Google Knowledge Graph Search API*
+**2.Google Knowledge Graph Search API**
 
 This is how the application looks like
 <br>
